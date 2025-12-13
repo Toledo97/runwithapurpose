@@ -14,7 +14,6 @@ export default function RacesPage() {
           {RaceFrame("Future Races",false, futureRaces)}
                 
           {RaceFrame("Past Races",true, pastRaces)}
-                
 
         </div>
       </main>
@@ -35,7 +34,6 @@ function RaceFrame(title: string, opt: boolean, race: Race[]) {
       <div className='flex flex-col gap-4 w-full'>
 
         {race.map((item: Race, idx) => {
-          const thisDate = new Date(item.date)
 
           return (
             <div key={item.name}>
@@ -68,7 +66,7 @@ function RaceFrame(title: string, opt: boolean, race: Race[]) {
                   </div>
 
                   <div >
-                    {thisDate.getMonth() + 1}/{thisDate.getDate()}/{thisDate.getFullYear()}
+                    {item.date.month}/{item.date.day}/{item.date.year}
                   </div>
                 </div>
               </div>

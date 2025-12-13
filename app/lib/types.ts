@@ -26,8 +26,14 @@ export type Time = {
 
 export type Race = {
     name: string;
-    date: string;
+    date: RaceDate;
     imageData: ImageData
     distance: string;
     time: Time;
+}
+
+export type RaceDate = {
+    month: number;
+    day: number;
+    year: number;
 }
