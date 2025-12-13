@@ -1,11 +1,12 @@
 'use client';
+
 import { sponsors } from '@/app/lib/data';
 import { Dictionary } from '@/app/lib/interfaces';
 import { Sponsor } from '@/app/lib/types';
 import Image from "next/image";
 import { SocialIcon } from 'react-social-icons'
 
-export default function TierFrame(Tier: string) {
+export default function TierFrame(Tier: string, url: string) {
 
     const TierSponsors = sponsors.filter((item) => item.tier === Tier)
 
@@ -14,8 +15,6 @@ export default function TierFrame(Tier: string) {
         "Gold": "text-amber-400",
         "Silver": "text-slate-300"
     };
-
-    const url = process.env.BLOB_URL || "";
 
     return (<>
         {TierSponsors.length !== 0 &&

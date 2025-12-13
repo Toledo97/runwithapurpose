@@ -2,8 +2,8 @@
 
 import TierFrame from '@/app/components/tierframe';
 
-
 export default function SponsorsPage() {
+    const url = process.env.BLOB_URL || "";
 
   return (
     <div className="flex min-h-screen items-center justify-center font-sans">
@@ -17,11 +17,11 @@ export default function SponsorsPage() {
 
           <div className="border-t-2 border-stone-700 w-full"></div>
 
-          {TierFrame("Platinum")}
+          {TierFrame("Platinum", url)}
 
-          {TierFrame("Gold")}
+          {TierFrame("Gold", url)}
 
-          {TierFrame("Silver")}
+          {TierFrame("Silver", url)}
         </div>
       </main>
     </div>
