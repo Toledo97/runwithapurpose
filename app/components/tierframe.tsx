@@ -6,7 +6,7 @@ import { Sponsor } from '@/app/lib/types';
 import Image from "next/image";
 import { SocialIcon } from 'react-social-icons'
 
-export default function TierFrame(Tier: string, url: string) {
+export default function TierFrame({Tier, url}:{Tier: string, url: string}) {
 
     const TierSponsors = sponsors.filter((item) => item.tier === Tier)
 

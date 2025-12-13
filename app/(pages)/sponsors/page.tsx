@@ -1,3 +1,4 @@
+'use client';
 
 import TierFrame from '@/app/components/tierframe';
 
@@ -16,11 +17,9 @@ export default function SponsorsPage() {
 
           <div className="border-t-2 border-stone-700 w-full"></div>
 
-          {TierFrame("Platinum", url)}
-
-          {TierFrame("Gold", url)}
-
-          {TierFrame("Silver", url)}
+          <TierFrame Tier="Gold" url={url}/>
+          <TierFrame Tier="Silver" url={url}/>
+          
         </div>
       </main>
     </div>
