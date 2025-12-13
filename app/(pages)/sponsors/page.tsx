@@ -1,4 +1,3 @@
-'use client';
 
 import TierFrame from '@/app/components/tierframe';
 
