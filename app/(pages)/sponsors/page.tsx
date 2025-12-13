@@ -1,9 +1,9 @@
-'use client';
 
 import TierFrame from '@/app/components/tierframe';
 
 export default function SponsorsPage() {
-    const url = process.env.BLOB_URL || "";
+
+  const url = process.env.BLOB_URL || "";
 
   return (
     <div className="flex min-h-screen items-center justify-center font-sans">
@@ -19,7 +19,7 @@ export default function SponsorsPage() {
 
           <TierFrame Tier="Gold" url={url}/>
           <TierFrame Tier="Silver" url={url}/>
-          
+
         </div>
       </main>
     </div>
