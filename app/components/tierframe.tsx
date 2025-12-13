@@ -15,6 +15,8 @@ export default function TierFrame(Tier: string) {
         "Silver": "text-slate-300"
     };
 
+    const url = process.env.BLOB_URL || "";
+
     return (<>
         {TierSponsors.length !== 0 &&
             <>
@@ -30,7 +32,7 @@ export default function TierFrame(Tier: string) {
                             TierSponsors.map((item, idx) => {
 
                                 return (
-                                    BusinessCard(idx, item)
+                                    BusinessCard(idx, item, url)
                                 )
                             })
                         }
@@ -46,7 +48,7 @@ export default function TierFrame(Tier: string) {
     )
 };
 
-function BusinessCard(idx: number, sponsor: Sponsor) {
+function BusinessCard(idx: number, sponsor: Sponsor, url: string) {
     return (
         <div key={idx} className={`flex flex-col gap-2 p-4 rounded w-96 text-stone-800 shadow-xl`}>
 
@@ -56,7 +58,7 @@ function BusinessCard(idx: number, sponsor: Sponsor) {
 
                     <Image
                         className={`${sponsor.bg}`}
-                        src={`/sponsors${sponsor.logo}`}
+                        src={`${url}/sponsors${sponsor.logo}`}
                         alt={sponsor.name}
                         width={sponsor?.width || 96}
                         height={96}

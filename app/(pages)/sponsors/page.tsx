@@ -1,5 +1,7 @@
 'use client';
+
 import TierFrame from '@/app/components/tierframe';
+
 
 export default function SponsorsPage() {
 

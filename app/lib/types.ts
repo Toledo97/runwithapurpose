@@ -37,3 +37,9 @@ export type RaceDate = {
     day: number;
     year: number;
 }
+
+
+
+export interface RaceProps {
+    title: string, opt: boolean, race: Race[], url: string 
+}
