@@ -120,20 +120,20 @@ const futureRaces: Race[] = [
         imageData: { alt: "Shamrock Shuffle", src: "/shamrock.png", w: 135, h: 100 },
         distance: "8k",
         time: { hours: 0, minutes: 0, seconds: 0 }
-    }, {
-
-        name: "New Years Eve 5k",
-        
-        date: { month: 12, day: 31, year: 2025 },
-        imageData: { alt: "New Years Eve 5k", src: "/nye5k.avif", w: 100, h: 90 },
-        distance: "5 km",
-        time: { hours: 0, minutes: 0, seconds: 0 }
     },
 ]
 
 const pastRaces: Race[] =
     [
         {
+
+            name: "New Years Eve 5k",
+
+            date: { month: 12, day: 31, year: 2025 },
+            imageData: { alt: "New Years Eve 5k", src: "/nye5k.avif", w: 100, h: 90 },
+            distance: "5 km",
+            time: { hours: 0, minutes: 0, seconds: 0 }
+        }, {
 
             name: "Chi Town Turkey Trot",
             date: { month: 11, day: 27, year: 2025 },
