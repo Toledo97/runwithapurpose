@@ -129,7 +129,7 @@ const pastRaces: Race[] =
             date: { month: 10, day: 3, year: 2026 },
             imageData: { alt: "Slice of Chicago", src: "/slicechi.png", w: 100, h: 130 },
             distance: "5 km",
-            time: { hours: 0, minutes: 35, seconds: 03 }
+            time: { hours: 0, minutes: 35, seconds: 3 }
         },
 {
             name: "Latinos Run Club Race/Run",
