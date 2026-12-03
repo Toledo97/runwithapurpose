@@ -101,39 +101,59 @@ const sponsors = [
 ]
 
 const futureRaces: Race[] = [
-    {
+    
+]
+
+const pastRaces: Race[] =
+    [
+
+
+{
         name: "Chicago Marathon",
-        date: { month: 8, day: 11, year: 2026 },
+        date: { month: 10, day: 11, year: 2026 },
 
         imageData: { alt: "Bank of America Chicago Marathon", src: "/chimarathon.png", w: 70, h: 50 },
         distance: "26.2 mi",
-        time: { hours: 0, minutes: 0, seconds: 0 }
-    }, {
+        time: { hours: 5, minutes: 51, seconds: 30 }
+    }, 
+
+{
+            name: "Slice of Chicago",
+            date: { month: 10, day: 3, year: 2026 },
+            imageData: { alt: "Slice of Chicago", src: "/sanjuanrun.png", w: 100, h: 130 },
+            distance: "5 km",
+            time: { hours: 0, minutes: 35, seconds: 3 }
+        },
+{
+            name: "Latinos Run Club Race/Run",
+            date: { month: 10, day: 3, year: 2026 },
+            imageData: { alt: "Latinos Run Club Race/Run", src: "/sanjuanrun.png", w: 100, h: 130 },
+            distance: "3.62 mi",
+            time: { hours: 0, minutes: 32, seconds: 44 }
+        },
+{
+
+            name: "San Juan Run",
+            date: { month: 6, day: 21, year: 2026 },
+            imageData: { alt: "San Juan Run", src: "/sanjuanrun.png", w: 100, h: 130 },
+            distance: "5 km",
+            time: { hours: 0, minutes: 31, seconds: 27 }
+        },
+
+{
         name: "Chicago 13.1",
         date: { month: 6, day: 7, year: 2026 },
         imageData: { alt: "Bank of America Chicago 13.1 - Half Marathon", src: "/chi13.png", w: 70, h: 0 },
         distance: "13.1 mi",
-        time: { hours: 0, minutes: 0, seconds: 0 }
+        time: { hours: 2, minutes: 33, seconds: 51 }
     }, {
         name: "Shamrock Shuffle",
         date: { month: 3, day: 22, year: 2026 },
         imageData: { alt: "Shamrock Shuffle", src: "/shamrock.png", w: 135, h: 100 },
         distance: "8k",
-        time: { hours: 0, minutes: 0, seconds: 0 }
+        time: { hours: 0, minutes: 47, seconds: 56 }
     },
-]
-
-const pastRaces: Race[] =
-    [
         {
-
-            name: "New Years Eve 5k",
-
-            date: { month: 12, day: 31, year: 2025 },
-            imageData: { alt: "New Years Eve 5k", src: "/nye5k.avif", w: 100, h: 90 },
-            distance: "5 km",
-            time: { hours: 0, minutes: 0, seconds: 0 }
-        }, {
 
             name: "Chi Town Turkey Trot",
             date: { month: 11, day: 27, year: 2025 },
