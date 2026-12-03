@@ -133,7 +133,7 @@ const pastRaces: Race[] =
         },
 {
             name: "Latinos Run Club Race/Run",
-            date: { month: 10, day: 3, year: 2026 },
+            date: { month: 9, day: 29, year: 2026 },
             imageData: { alt: "Latinos Run Club Race/Run", src: "/latinosrun.png", w: 100, h: 130 },
             distance: "3.62 mi",
             time: { hours: 0, minutes: 32, seconds: 44 }
