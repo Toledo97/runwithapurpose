@@ -81,7 +81,7 @@ const sponsors = [
         "address": ["2550 W Division St."],
         "cityState": "Chicago, IL",
         "logo": "/Reinas.png",
-        "tier": "Silver",
+        "tier": "Gold",
         "socials": [
             "https://www.instagram.com/reinascakes1/?hl=en",
             "https://www.facebook.com/cakesdereina/"
@@ -106,7 +106,14 @@ const futureRaces: Race[] = [
 
 const pastRaces: Race[] =
     [
+{
 
+            name: "Coquito Dash",
+            date: { month: 11, day: 21, year: 2026 },
+            imageData: { alt: "Coquito Dash", src: "/coquito.png", w: 100, h: 100 },
+            distance: "2.97 mi",
+            time: { hours: 0, minutes: 31, seconds: 34 }
+        }, 
 
 {
         name: "Chicago Marathon",
@@ -120,14 +127,14 @@ const pastRaces: Race[] =
 {
             name: "Slice of Chicago",
             date: { month: 10, day: 3, year: 2026 },
-            imageData: { alt: "Slice of Chicago", src: "/sanjuanrun.png", w: 100, h: 130 },
+            imageData: { alt: "Slice of Chicago", src: "/slicechi.png", w: 100, h: 130 },
             distance: "5 km",
-            time: { hours: 0, minutes: 35, seconds: 3 }
+            time: { hours: 0, minutes: 35, seconds: 03 }
         },
 {
             name: "Latinos Run Club Race/Run",
             date: { month: 10, day: 3, year: 2026 },
-            imageData: { alt: "Latinos Run Club Race/Run", src: "/sanjuanrun.png", w: 100, h: 130 },
+            imageData: { alt: "Latinos Run Club Race/Run", src: "/latinosrun.png", w: 100, h: 130 },
             distance: "3.62 mi",
             time: { hours: 0, minutes: 32, seconds: 44 }
         },
